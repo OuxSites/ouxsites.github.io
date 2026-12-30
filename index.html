@@ -272,22 +272,22 @@
         margin-top: 2.2rem;
         display: flex; flex-wrap: wrap; gap: .75rem;
       }
-      /* five buttons, kept even at every width: below the one-row fit
-         they settle into balanced rows — three above, two below, each
-         row filling the same width on a six-column grid — and on
+      /* seven buttons, kept even at every width: below the one-row fit
+         they settle into balanced rows — three above, three below, each
+         row filling the same width on a six-column grid, with the
+         seventh centred beneath them at the same width — and on
          phones a single calm full-width stack — the same .75rem gap
          throughout, so no row ever crowds and no button is ever left
-         on its own */
+         stranded at the edge on its own */
       @media (max-width: 71.99rem) {
         .hero-nav { display: grid; grid-template-columns: repeat(6, 1fr); }
-        .hero-nav .btn { justify-content: center; text-align: center; width: 100%; }
-        .hero-nav .btn:nth-child(-n+3) { grid-column: span 2; }
-        .hero-nav .btn:nth-child(n+4) { grid-column: span 3; }
+        .hero-nav .btn { justify-content: center; text-align: center; width: 100%; grid-column: span 2; }
+        .hero-nav .btn:last-child { grid-column: 3 / span 2; }
       }
       @media (max-width: 36rem) {
         .hero-nav { grid-template-columns: 1fr; }
-        .hero-nav .btn:nth-child(-n+3),
-        .hero-nav .btn:nth-child(n+4) { grid-column: auto; }
+        .hero-nav .btn { grid-column: auto; }
+        .hero-nav .btn:last-child { grid-column: auto; }
       }
       /* one button language for the whole page, taken from the panel
          toggles: flat, never raised — a pill outline with a fine gold
@@ -999,8 +999,10 @@
           <nav class="hero-nav" aria-label="Page sections">
             <a class="btn btn-royal" href="#spotlights">See the spotlight<span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 6 15.5 12 9.5 18"/></svg></span></a>
             <a class="btn btn-secondary" href="#makers">From the makers.<span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 6 15.5 12 9.5 18"/></svg></span></a>
+            <a class="btn btn-secondary" href="#gallery">The gallery.<span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 6 15.5 12 9.5 18"/></svg></span></a>
             <a class="btn btn-secondary" href="#craft">The standard of care<span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 6 15.5 12 9.5 18"/></svg></span></a>
             <a class="btn btn-secondary" href="#how">How it works<span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 6 15.5 12 9.5 18"/></svg></span></a>
+            <a class="btn btn-secondary" href="#pricing">Fairly priced.<span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 6 15.5 12 9.5 18"/></svg></span></a>
             <a class="btn btn-secondary" href="#questions">Questions, answered.<span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 6 15.5 12 9.5 18"/></svg></span></a>
           </nav>
         </div>
