@@ -462,6 +462,56 @@
       .closing .seal-mark .fleur { width: 1.5rem; height: 1.5rem; color: var(--gold); }
       .closing .seal-mark .line { height: 1px; width: 5rem; background: var(--gold-soft); }
 
+      /* ---------- how it works ---------- */
+      .how { text-align: center; padding-top: 0; }
+      .how h2 { font-size: clamp(1.8rem, 5vw, 2.4rem); font-weight: 600; max-width: 36rem; margin: 0 auto; }
+      .how .seal-mark { display: grid; justify-items: center; gap: .8rem; margin-bottom: 1.8rem; }
+      .how .seal-mark .fleur { width: 1.5rem; height: 1.5rem; color: var(--gold); }
+      .how .seal-mark .line { height: 1px; width: 5rem; background: var(--gold-soft); }
+      .how-intro { margin: 1rem auto 0; color: var(--ink-soft); max-width: 32rem; }
+      .how-steps {
+        list-style: none;
+        margin: 2.75rem auto 0; padding: 0;
+        max-width: 38rem;
+        display: grid; gap: 0;
+        text-align: left;
+      }
+      .how-step {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 1.15rem;
+        align-items: start;
+        padding: 1.5rem 0;
+        border-top: 1px solid var(--line);
+      }
+      .how-step:last-child { border-bottom: 1px solid var(--line); }
+      .how-step .num {
+        width: 2.6rem; height: 2.6rem;
+        border-radius: 50%;
+        border: 1px solid var(--gold-soft);
+        display: grid; place-items: center;
+        font-family: "Cinzel", "Times New Roman", serif;
+        font-size: 1.05rem; font-weight: 600;
+        color: var(--gold);
+        line-height: 1;
+      }
+      .how-step h3 {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-weight: 600;
+        font-size: 1.45rem;
+        line-height: 1.3;
+        color: var(--ink);
+        margin-bottom: .35rem;
+      }
+      .how-step p {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-weight: 500;
+        font-size: 1.22rem;
+        line-height: 1.65;
+        color: var(--ink-soft);
+      }
+      .how-actions { margin-top: 2.25rem; display: flex; justify-content: center; }
+
       /* ---------- contact ---------- */
       .contact { text-align: center; padding-top: 0; }
       .contact h2 { font-size: clamp(1.8rem, 5vw, 2.4rem); font-weight: 600; max-width: 36rem; margin: 0 auto; }
@@ -615,6 +665,42 @@
           <div class="seal-mark" aria-hidden="true"><svg class="fleur"><use href="#fleur"/></svg><span class="line"></span></div>
           <h2>More to come.</h2>
           <p>New sites join the spotlight as they’re finished — each one created, cared for, and carried forward with the same drive and heart its creator poured into the work it holds.</p>
+        </div>
+      </section>
+
+      <hr class="gold-rule" />
+
+      <section class="how" id="how">
+        <div class="wrap">
+          <div class="seal-mark" aria-hidden="true"><svg class="fleur"><use href="#fleur"/></svg><span class="line"></span></div>
+          <h2>How it works</h2>
+          <p class="how-intro">Taking the first step is smaller than it may seem — and you can start here.</p>
+          <ol class="how-steps">
+            <li class="how-step">
+              <span class="num" aria-hidden="true">1</span>
+              <div>
+                <h3>It begins with a conversation</h3>
+                <p>Write to the studio and tell us about what you have made, in your own words. That is the whole of the first step — an open door, and a studio glad to hear from you.</p>
+              </div>
+            </li>
+            <li class="how-step">
+              <span class="num" aria-hidden="true">2</span>
+              <div>
+                <h3>Understood where it lives</h3>
+                <p>The studio asks about your work and listens — hearing what it means to you, and seeing it where it lives, on its own ground. From that understanding the building begins, so your site can show your work as truly as you made it.</p>
+              </div>
+            </li>
+            <li class="how-step">
+              <span class="num" aria-hidden="true">3</span>
+              <div>
+                <h3>From there, it is looked after</h3>
+                <p>Your site is kept ready for everyone who comes to it, and the looking after does not end there. When you would like something changed — a new photograph, fresh words, anything at all — you only have to ask, and it will be done gladly.</p>
+              </div>
+            </li>
+          </ol>
+          <div class="how-actions">
+            <a class="btn btn-royal" href="mailto:ouxsites@gmail.com">Write to the Studio</a>
+          </div>
         </div>
       </section>
 
